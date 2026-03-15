@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+numpy
+opencv-python
+librosa
+soundfile
+tensorflow
+faiss-cpu
+sentence-transformers
+
